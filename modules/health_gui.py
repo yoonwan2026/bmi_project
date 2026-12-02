@@ -1,3 +1,8 @@
+# AI 사용 주석
+# AI 종류: Claude
+# AI 사용 목적: tkinter를 활용한 건강정보 관리 GUI 코드를 다른 모듈과 충돌 없이 쉽고 짧게 정리하고, 화면 구성과 파일 저장/불러오기 방법을 이해하기 위해 활용함.
+# 사용한 사람: 본인
+# 사용 날짜: 2026-12-02
 
 import tkinter as tk
 from tkinter import messagebox, simpledialog
@@ -258,9 +263,3 @@ class HealthManagerGUI:
         except Exception as e:
             messagebox.showerror("오류", str(e))
 
-
-# 프로그램 실행
-if __name__ == "__main__":
-    root = tk.Tk()
-    app = HealthManagerGUI(root)
-    root.mainloop()
